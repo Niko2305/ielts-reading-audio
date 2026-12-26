@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>雅思精读 · 英音随身听</title>
+  <style>
+    :root {
+      --bg: #f6f7f9;
+      --card: #ffffff;
+      --text: #181a1f;
+      --muted: #646b77;
+      --border: #e6e8ee;
+      --accent: #2563eb;
+      --accent-soft: #eff6ff;
+      --accent-hover: #1d4ed8;
+      --pill-bg: #f0f2f6;
+      --shadow: 0 8px 30px rgba(15, 23, 42, 0.06);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1115;
+        --card: #171a21;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #262b36;
+        --accent: #60a5fa;
+        --accent-soft: rgba(96, 165, 250, 0.14);
+        --accent-hover: #3b82f6;
+        --pill-bg: #202530;
+        --shadow: 0 8px 30px rgba(0, 0, 0, 0.35);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+      padding: 16px 14px 48px;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+    }
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 14px;
+      gap: 12px;
+    }
+    .brand {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--muted);
+      letter-spacing: 0.02em;
+    }
+    select#picker {
+      background: var(--card);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 6px 10px;
+      font-size: 13px;
+      max-width: 58%;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 22px 20px;
+      box-shadow: var(--shadow);
+    }
+    .topic {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 22px;
+      line-height: 1.32;
+      font-weight: 700;
+    }
+    .subtitle {
+      margin: 0 0 20px;
+      color: var(--muted);
+      font-size: 15px;
+    }
+    .player {
+      background: var(--pill-bg);
+      border-radius: 16px;
+      padding: 16px;
+      margin-bottom: 22px;
+    }
+    .controls {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      margin-bottom: 14px;
+    }
+    button {
+      font-family: inherit;
+      cursor: pointer;
+      border: none;
+      transition: transform 0.1s ease, background 0.15s ease;
+    }
+    button:active { transform: scale(0.95); }
+    .play-btn {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      background: var(--accent);
+      color: #fff;
+      font-size: 22px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 6px 18px rgba(37, 99, 235, 0.35);
+    }
+    .play-btn:hover { background: var(--accent-hover); }
+    .seek-btn {
+      background: var(--card);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 8px 14px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .progress-wrap {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    .time {
+      font-size: 12px;
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+      min-width: 38px;
+      text-align: center;
+    }
+    input[type="range"] {
+      flex: 1;
+      accent-color: var(--accent);
+      height: 4px;
+      cursor: pointer;
+    }
+    .speeds {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .speed-btn {
+      background: transparent;
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .speed-btn.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+    .en-text {
+      font-size: 17px;
+      line-height: 1.82;
+      margin: 0 0 18px;
+      letter-spacing: 0.005em;
+    }
+    .divider {
+      height: 1px;
+      background: var(--border);
+      margin: 18px 0;
+    }
+    .cn-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 8px;
+    }
+    .section-label {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .toggle-btn {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .cn-text {
+      font-size: 15px;
+      line-height: 1.85;
+      color: var(--text);
+      margin: 0;
+    }
+    .hidden { display: none; }
+    .vocab-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+    }
+    .vocab-chip {
+      background: var(--pill-bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 6px 11px;
+      font-size: 13px;
+    }
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 16px;
+      gap: 10px;
+    }
+    .nav button {
+      flex: 1;
+      background: var(--card);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .nav button:disabled { opacity: 0.4; cursor: not-allowed; }
+    .hint {
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 18px;
+    }
+    .error-msg {
+      color: #dc2626;
+      font-size: 13px;
+      text-align: center;
+      margin-top: 8px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <div class="brand">🎧 雅思精读 · 英音随身听</div>
+      <select id="picker" aria-label="选择精读文章"></select>
+    </div>
+
+    <div class="card">
+      <div class="topic" id="topic">加载中...</div>
+      <h1 id="title-en">Loading...</h1>
+      <p class="subtitle" id="title-cn"></p>
+
+      <div class="player">
+        <div class="controls">
+          <button class="seek-btn" id="back-btn" title="后退 5 秒">↺ 5s</button>
+          <button class="play-btn" id="play-btn" aria-label="播放或暂停">▶</button>
+          <button class="seek-btn" id="fwd-btn" title="前进 5 秒">5s ↻</button>
+        </div>
+        <div class="progress-wrap">
+          <span class="time" id="cur-time">0:00</span>
+          <input type="range" id="progress" min="0" max="100" value="0" step="0.1" aria-label="播放进度" />
+          <span class="time" id="dur-time">0:00</span>
+        </div>
+        <div class="speeds">
+          <button class="speed-btn" data-rate="0.75">0.75x 慢速</button>
+          <button class="speed-btn active" data-rate="1">1.0x 常速</button>
+          <button class="speed-btn" data-rate="1.25">1.25x</button>
+          <button class="speed-btn" data-rate="1.5">1.5x</button>
+        </div>
+        <div class="error-msg hidden" id="audio-err">音频加载失败，请稍后重试或检查网络。</div>
+        <audio id="audio" preload="metadata"></audio>
+      </div>
+
+      <p class="en-text" id="en-text"></p>
+
+      <div class="divider"></div>
+
+      <div class="cn-header">
+        <span class="section-label">中文翻译</span>
+        <button class="toggle-btn" id="toggle-cn">隐藏译文</button>
+      </div>
+      <p class="cn-text" id="cn-text"></p>
+
+      <div class="divider"></div>
+
+      <div class="section-label">高频词汇</div>
+      <div class="vocab-list" id="vocab-list"></div>
+    </div>
+
+    <div class="nav">
+      <button id="prev-btn">← 上一篇</button>
+      <button id="next-btn">下一篇 →</button>
+    </div>
+
+    <p class="hint">英音神经语音（en-GB）· 支持跟读倍速调节</p>
+  </div>
+
+  <script>
+    const audio = document.getElementById('audio');
+    const playBtn = document.getElementById('play-btn');
+    const progress = document.getElementById('progress');
+    const curTime = document.getElementById('cur-time');
+    const durTime = document.getElementById('dur-time');
+    const audioErr = document.getElementById('audio-err');
+    const picker = document.getElementById('picker');
+    const toggleCn = document.getElementById('toggle-cn');
+    const cnText = document.getElementById('cn-text');
+    const prevBtn = document.getElementById('prev-btn');
+    const nextBtn = document.getElementById('next-btn');
+
+    let passages = [];
+    let currentIdx = 0;
+    let currentRate = 1;
+
+    function fmtTime(sec) {
+      if (!isFinite(sec) || sec < 0) return '0:00';
+      const m = Math.floor(sec / 60);
+      const s = Math.floor(sec % 60);
+      return `${m}:${s.toString().padStart(2, '0')}`;
+    }
+
+    function render(idx, updateUrl = true) {
+      if (!passages.length) return;
+      currentIdx = (idx + passages.length) % passages.length;
+      const p = passages[currentIdx];
+
+      document.getElementById('topic').textContent = `${String(currentIdx + 1).padStart(2, '0')}/${passages.length} · ${p.topic}`;
+      document.getElementById('title-en').textContent = p.title_en;
+      document.getElementById('title-cn').textContent = p.title_cn;
+      document.getElementById('en-text').textContent = p.en;
+      cnText.textContent = p.cn;
+      document.title = `${p.title_en} · 雅思精读`;
+
+      const vocabEl = document.getElementById('vocab-list');
+      vocabEl.innerHTML = '';
+      (p.vocab || []).forEach(v => {
+        const chip = document.createElement('span');
+        chip.className = 'vocab-chip';
+        chip.textContent = v;
+        vocabEl.appendChild(chip);
+      });
+
+      audioErr.classList.add('hidden');
+      audio.src = p.audio;
+      audio.playbackRate = currentRate;
+      playBtn.textContent = '▶';
+      progress.value = 0;
+      curTime.textContent = '0:00';
+      durTime.textContent = '0:00';
+
+      picker.value = String(currentIdx);
+      prevBtn.disabled = false;
+      nextBtn.disabled = false;
+
+      if (updateUrl) {
+        const url = new URL(window.location.href);
+        url.searchParams.set('id', String(currentIdx));
+        window.history.replaceState({}, '', url);
+      }
+    }
+
+    playBtn.addEventListener('click', async () => {
+      audioErr.classList.add('hidden');
+      if (audio.paused) {
+        try {
+          audio.playbackRate = currentRate;
+          await audio.play();
+        } catch (err) {
+          audioErr.classList.remove('hidden');
+        }
+      } else {
+        audio.pause();
+      }
+    });
+
+    audio.addEventListener('play', () => { playBtn.textContent = '⏸'; });
+    audio.addEventListener('pause', () => { playBtn.textContent = '▶'; });
+    audio.addEventListener('ended', () => { playBtn.textContent = '▶'; });
+    audio.addEventListener('error', () => { audioErr.classList.remove('hidden'); playBtn.textContent = '▶'; });
+
+    audio.addEventListener('loadedmetadata', () => {
+      durTime.textContent = fmtTime(audio.duration);
+    });
+    audio.addEventListener('timeupdate', () => {
+      curTime.textContent = fmtTime(audio.currentTime);
+      if (audio.duration) {
+        progress.value = String((audio.currentTime / audio.duration) * 100);
+      }
+    });
+    progress.addEventListener('input', () => {
+      if (audio.duration) {
+        audio.currentTime = (Number(progress.value) / 100) * audio.duration;
+      }
+    });
+
+    document.getElementById('back-btn').addEventListener('click', () => {
+      audio.currentTime = Math.max(0, audio.currentTime - 5);
+    });
+    document.getElementById('fwd-btn').addEventListener('click', () => {
+      if (audio.duration) audio.currentTime = Math.min(audio.duration, audio.currentTime + 5);
+    });
+
+    document.querySelectorAll('.speed-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.speed-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        currentRate = Number(btn.dataset.rate);
+        audio.playbackRate = currentRate;
+      });
+    });
+
+    toggleCn.addEventListener('click', () => {
+      const isHidden = cnText.classList.toggle('hidden');
+      toggleCn.textContent = isHidden ? '显示译文' : '隐藏译文';
+    });
+
+    picker.addEventListener('change', () => render(Number(picker.value)));
+    prevBtn.addEventListener('click', () => render(currentIdx - 1));
+    nextBtn.addEventListener('click', () => render(currentIdx + 1));
+
+    fetch('passages.json')
+      .then(r => r.json())
+      .then(data => {
+        passages = data;
+        picker.innerHTML = '';
+        passages.forEach((p, i) => {
+          const opt = document.createElement('option');
+          opt.value = String(i);
+          opt.textContent = `${i + 1}. ${p.title_cn}`;
+          picker.appendChild(opt);
+        });
+        const params = new URLSearchParams(window.location.search);
+        const rawId = Number(params.get('id'));
+        const startIdx = Number.isInteger(rawId) && rawId >= 0 && rawId < passages.length ? rawId : 0;
+        render(startIdx, false);
+      })
+      .catch(() => {
+        document.getElementById('title-en').textContent = '加载文章失败，请刷新重试';
+      });
+  </script>
+</body>
+</html>

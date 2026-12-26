@@ -1,0 +1,152 @@
+[
+  {
+    "id": 0,
+    "title_en": "How Architecture Shapes Human Behaviour",
+    "title_cn": "建筑如何塑造人类行为",
+    "topic": "建筑与环境心理学",
+    "en": "Over the past three decades, environmental psychologists have demonstrated that the physical design of buildings profoundly influences how people think, feel, and interact. Spaces flooded with natural daylight, for instance, tend to elevate mood and enhance concentration, whereas windowless rooms often induce fatigue and stress. Ceiling height also plays a subtle yet measurable role: higher ceilings encourage abstract, creative thinking, while lower ceilings promote focused, detail-oriented tasks. Consequently, modern hospitals, schools, and offices are increasingly adopting evidence-based design principles to support both well-being and productivity.",
+    "cn": "过去三十年来，环境心理学家已经证明，建筑的物理设计深刻地影响着人们的思考、感受与互动方式。例如，充满自然采光的空间往往能提升情绪并增强专注力，而无窗房间则常常引发疲劳与压力。层高同样发挥着微妙却可测量的作用：较高的天花板鼓励抽象和创造性思维，而较低的天花板则有助于专注、注重细节的任务。因此，现代医院、学校和办公室正越来越多地采用循证设计原则，以兼顾身心健康与工作效率。",
+    "vocab": [
+      "profoundly (adv.) 深刻地",
+      "induce (v.) 引发，导致",
+      "subtle (adj.) 微妙的",
+      "evidence-based (adj.) 循证的，以证据为基础的"
+    ],
+    "audio": "audio/passage-00.mp3"
+  },
+  {
+    "id": 1,
+    "title_en": "The Revival of Analog Craft in a Digital Era",
+    "title_cn": "数字时代中传统手工艺的复兴",
+    "topic": "艺术设计与文化",
+    "en": "Despite the ubiquity of screens and automated manufacturing, handmade objects are experiencing a notable resurgence among younger consumers. Psychologists attribute this trend to 'digital fatigue', a growing desire to reconnect with tangible materials and slower rhythms of creation. Unlike mass-produced goods, ceramic vessels, hand-bound notebooks, and woven textiles carry minor imperfections that signify human presence and authenticity. For many designers, blending traditional craftsmanship with computational tools now offers a compelling pathway toward sustainable, emotionally resonant innovation.",
+    "cn": "尽管屏幕和自动化制造无处不在，手工制品却在年轻消费者中迎来了显著的复兴。心理学家将这一趋势归因于“数字疲劳”——即人们越来越渴望重新与可触碰的材料和较慢的创作节奏建立联系。与大规模生产的商品不同，陶瓷器皿、手工装订笔记本和编织品带着细微的瑕疵，这些瑕疵恰恰象征着人的存在与真实感。对许多设计师而言，将传统工艺与计算工具相结合，正为可持续且能引发情感共鸣的创新提供了一条极具吸引力的路径。",
+    "vocab": [
+      "ubiquity (n.) 无处不在",
+      "resurgence (n.) 复兴，回潮",
+      "tangible (adj.) 有形的，可触碰的",
+      "resonant (adj.) 引起共鸣的"
+    ],
+    "audio": "audio/passage-01.mp3"
+  },
+  {
+    "id": 2,
+    "title_en": "Urban Green Spaces and Mental Resilience",
+    "title_cn": "城市绿地与心理韧性",
+    "topic": "城市规划与健康",
+    "en": "As global urbanization accelerates, city planners face mounting pressure to balance dense infrastructure with ecological vitality. Research conducted across several metropolitan areas suggests that residents living within a ten-minute walk of parks exhibit significantly lower levels of chronic anxiety than those in concrete-dominated neighbourhoods. Even brief exposure to greenery can lower cortisol levels and restore depleted attention spans. As a result, contemporary urban design increasingly treats pocket parks, rooftop gardens, and tree-lined corridors not as decorative luxuries, but as essential public health infrastructure.",
+    "cn": "随着全球城市化进程加快，城市规划者在平衡高密度基础设施与生态活力方面面临越来越大的压力。在多个大都市地区开展的研究表明，居住在距离公园步行十分钟范围内的居民，其慢性焦虑水平显著低于居住在混凝土主导社区的居民。哪怕只是短暂接触绿色植被，也能降低皮质醇水平并恢复耗竭的注意力。因此，当代城市设计越来越多地将口袋公园、屋顶花园和林荫走廊视为不可或缺的公共卫生基础设施，而非装饰性的奢侈品。",
+    "vocab": [
+      "mounting (adj.) 日益增长的",
+      "chronic (adj.) 慢性的，长期的",
+      "depleted (adj.) 耗竭的",
+      "essential (adj.) 不可或缺的"
+    ],
+    "audio": "audio/passage-02.mp3"
+  },
+  {
+    "id": 3,
+    "title_en": "Algorithmic Curation and Cultural Taste",
+    "title_cn": "算法推荐与文化品味",
+    "topic": "数字媒体与社会",
+    "en": "Recommendation algorithms now mediate much of our daily encounter with music, cinema, and visual art. While these systems dramatically reduce the effort required to discover relevant content, critics argue that they inadvertently narrow cultural horizons. By prioritizing familiarity and engagement metrics, platforms frequently steer users toward predictable styles, reinforcing existing preferences rather than sparking serendipitous discovery. Designing interfaces that preserve human curiosity while maintaining convenience remains one of the central challenges for contemporary media theorists.",
+    "cn": "如今，推荐算法中介了我们日常接触音乐、电影和视觉艺术的大部分体验。尽管这些系统极大降低了发现相关内容的成本，但批评者认为，它们在无意中收窄了人们的文化视野。通过优先考虑熟悉度和互动指标，平台常常将用户引导向可预测的风格，从而强化既有偏好，而非激发意外的发现。如何在保持便利性的同时保留人类的好奇心，仍是当代媒体理论家面临的核心挑战之一。",
+    "vocab": [
+      "mediate (v.) 调解，充当媒介",
+      "inadvertently (adv.) 无意中，不经意地",
+      "reinforce (v.) 强化，巩固",
+      "serendipitous (adj.) 意外而美好的"
+    ],
+    "audio": "audio/passage-03.mp3"
+  },
+  {
+    "id": 4,
+    "title_en": "Biomimicry: Learning from Natural Systems",
+    "title_cn": "仿生学：向自然系统学习",
+    "topic": "科技与可持续发展",
+    "en": "Biomimicry involves imitating biological structures and processes to solve complex human engineering problems. Rather than attempting to dominate nature through brute force and energy-intensive materials, innovators study organisms that have evolved remarkably efficient solutions over millions of years. The aerodynamic nose of Japan's bullet train, modelled on the kingfisher's beak, significantly reduced noise and power consumption. Similarly, self-cleaning architectural coatings inspired by lotus leaves demonstrate how observing microscopic natural patterns can yield durable, low-waste technologies.",
+    "cn": "仿生学涉及模仿生物结构与过程，以解决复杂的人类工程问题。创新者不再试图通过强力和高耗能材料征服自然，而是研究那些在数百万年中演化出极高效率方案的生物体。借鉴翠鸟喙部设计的日本新干线空气动力学车头，显著降低了噪音与能耗。同样，受荷叶启发的自清洁建筑涂层也表明，观察微观自然模式能够孕育出耐用且低浪费的技术。",
+    "vocab": [
+      "imitate (v.) 模仿",
+      "energy-intensive (adj.) 高耗能的",
+      "aerodynamic (adj.) 空气动力学的",
+      "durable (adj.) 耐用的"
+    ],
+    "audio": "audio/passage-04.mp3"
+  },
+  {
+    "id": 5,
+    "title_en": "The Paradox of Choice in Modern Interfaces",
+    "title_cn": "现代界面中的“选择悖论”",
+    "topic": "交互设计与认知科学",
+    "en": "Conventional wisdom holds that offering users more options inevitably leads to greater satisfaction. However, cognitive research repeatedly exposes a paradox: when confronted with an excessive number of choices, individuals experience decision paralysis and heightened regret. In digital product design, cluttered menus and endless configuration toggles often overwhelm working memory. Effective designers therefore practise progressive disclosure, presenting only essential controls upfront while tucking advanced features into secondary layers until genuinely needed.",
+    "cn": "传统观念认为，为用户提供更多选项必然会带来更高的满意度。然而，认知研究一再揭示出一个悖论：当面对过多选择时，个体会出现决策瘫痪并产生更强烈的后悔感。在数字产品设计中，杂乱的菜单和无穷无尽的设置开关往往会让工作记忆不堪重负。因此，优秀的设计师会采用“渐进式披露”策略——在首屏仅呈现核心控件，将高级功能收进次级层级，待真正需要时再展开。",
+    "vocab": [
+      "inevitably (adv.) 必然地",
+      "paralysis (n.) 瘫痪，停滞",
+      "cluttered (adj.) 杂乱无章的",
+      "progressive disclosure 渐进式披露"
+    ],
+    "audio": "audio/passage-05.mp3"
+  },
+  {
+    "id": 6,
+    "title_en": "Preserving Intangible Cultural Heritage Digitally",
+    "title_cn": "用数字技术保护非物质文化遗产",
+    "topic": "文化遗产与数字技术",
+    "en": "Traditional dances, oral storytelling, and regional crafts represent fragile forms of intangible heritage that cannot be preserved in glass display cases. To safeguard these practices from disappearing alongside ageing practitioners, cultural institutions are turning to motion capture, photogrammetry, and interactive archives. Although digital documentation cannot fully replace living mentorship within a community, it creates accessible records that enable future generations to study techniques, reinterpret motifs, and sustain cultural continuity in evolving contexts.",
+    "cn": "传统舞蹈、口述故事和地方手工艺代表了脆弱的非物质文化遗产，它们无法被保存在玻璃展柜里。为了防止这些技艺随年迈传承人的离去而消失，文化机构正求助于动作捕捉、摄影测量和交互式档案。尽管数字记录无法完全取代社区中的活态师徒传承，但它创建了易于获取的档案，使后代能够在不断演变的语境中研究技艺、重新诠释纹样，并延续文化脉络。",
+    "vocab": [
+      "fragile (adj.) 脆弱的",
+      "safeguard (v.) 保护，捍卫",
+      "accessible (adj.) 易于获取的",
+      "continuity (n.) 延续性，连贯性"
+    ],
+    "audio": "audio/passage-06.mp3"
+  },
+  {
+    "id": 7,
+    "title_en": "Why Playfulness Fuels Adult Creativity",
+    "title_cn": "为什么“玩心”能激发成年人的创造力",
+    "topic": "心理学与创新",
+    "en": "Play is frequently dismissed as a frivolous pastime reserved for childhood, yet empirical studies indicate that playful exploration remains vital throughout adulthood. When individuals approach an unfamiliar problem in a low-stakes, experimental mindset, they are far more willing to take intellectual risks and combine seemingly unrelated concepts. This psychological safety lowers the fear of making mistakes, which otherwise stifles originality. Leading research labs and design studios intentionally schedule time for open-ended prototyping precisely to cultivate such breakthroughs.",
+    "cn": "玩耍常被轻视为儿童专属的无聊消遣，但实证研究表明，带有玩心的探索在整个成年期都至关重要。当人们以低风险、实验性的心态面对陌生问题时，他们更愿意承担智力上的冒险，并将看似无关的概念结合起来。这种心理安全感降低了对犯错的恐惧——否则这种恐惧会扼杀原创性。顶尖研究实验室和设计工作室之所以刻意安排开放式原型制作的时间，正是为了孕育此类突破。",
+    "vocab": [
+      "frivolous (adj.) 无聊的，轻浮的",
+      "empirical (adj.) 实证的",
+      "stifle (v.) 扼杀，压制",
+      "cultivate (v.) 培养，孕育"
+    ],
+    "audio": "audio/passage-07.mp3"
+  },
+  {
+    "id": 8,
+    "title_en": "Circular Design and the End of Planned Obsolescence",
+    "title_cn": "循环设计与计划性报废的终结",
+    "topic": "可持续设计与经济",
+    "en": "For much of the twentieth century, industrial manufacturing followed a linear model of 'take, make, dispose', often reinforced by planned obsolescence that encouraged frequent replacement. Facing escalating resource scarcity and electronic waste, designers are now championing circular design principles. Products are engineered for easy disassembly, repair, and component reuse from the very outset. This paradigm shift requires not only material innovation, but also new business models in which companies profit from longevity and maintenance rather than disposable volume.",
+    "cn": "在二十世纪的大部分时间里，工业制造遵循“获取—制造—丢弃”的线性模式，并常常受到鼓励频繁换新的“计划性报废”强化。面对日益加剧的资源短缺和电子垃圾问题，设计师们如今正倡导循环设计原则：产品从一开始就为易于拆解、维修和零部件复用而设计。这一范式转变不仅需要材料创新，也需要新的商业模式——让企业通过耐用性与维护服务盈利，而非依赖一次性销量。",
+    "vocab": [
+      "escalating (adj.) 不断加剧的",
+      "disassembly (n.) 拆解",
+      "paradigm shift 范式转变",
+      "longevity (n.) 耐用性，长寿"
+    ],
+    "audio": "audio/passage-08.mp3"
+  },
+  {
+    "id": 9,
+    "title_en": "Typography and Reading Comprehension",
+    "title_cn": "字体排版与阅读理解",
+    "topic": "视觉传达与教育",
+    "en": "Typography is far more than an aesthetic wrapper for written language; it directly affects cognitive fluency and reading comprehension. Subtle adjustments to line spacing, letter proportions, and column width can measurably alter reading speed and eye fatigue, particularly on backlit digital displays. Research involving university students shows that clear visual hierarchy helps readers locate key arguments rapidly and retain complex information more accurately. Good typography therefore operates invisibly, guiding attention effortlessly without drawing unnecessary focus to itself.",
+    "cn": "字体排版绝不仅仅是书面语言的美学外衣；它直接影响认知流畅度与阅读理解能力。对行距、字形比例和栏宽的细微调整，能够显著改变阅读速度和眼部疲劳程度，在背光数字屏幕上尤为明显。针对大学生的研究表明，清晰的视觉层级有助于读者迅速定位核心论点，并更准确地记住复杂信息。因此，优秀的排版总是隐于无形——它毫不费力地引导注意力，而不会过度抢占读者视线。",
+    "vocab": [
+      "aesthetic (adj.) 美学的，审美的",
+      "fluency (n.) 流畅度",
+      "hierarchy (n.) 层级结构",
+      "effortlessly (adv.) 毫不费力地"
+    ],
+    "audio": "audio/passage-09.mp3"
+  }
+]
