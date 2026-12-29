@@ -228,6 +228,31 @@
       padding: 6px 11px;
       font-size: 13px;
     }
+    .sentence-card {
+      background: var(--pill-bg);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 13px 14px;
+      margin-top: 10px;
+    }
+    .s-en {
+      font-size: 15px;
+      font-weight: 600;
+      line-height: 1.65;
+      margin: 0 0 6px;
+    }
+    .s-cn {
+      font-size: 14px;
+      line-height: 1.7;
+      margin: 0 0 6px;
+      color: var(--text);
+    }
+    .s-note {
+      font-size: 12.5px;
+      line-height: 1.6;
+      margin: 0;
+      color: var(--muted);
+    }
     .nav {
       display: flex;
       justify-content: space-between;
@@ -304,6 +329,11 @@
 
       <div class="divider"></div>
 
+      <div class="section-label">逐句解析与翻译</div>
+      <div id="sentence-list"></div>
+
+      <div class="divider"></div>
+
       <div class="section-label">高频词汇</div>
       <div class="vocab-list" id="vocab-list"></div>
     </div>
@@ -359,6 +389,24 @@
         chip.className = 'vocab-chip';
         chip.textContent = v;
         vocabEl.appendChild(chip);
+      });
+
+      const sentenceEl = document.getElementById('sentence-list');
+      sentenceEl.innerHTML = '';
+      (p.sentences || []).forEach((s, i) => {
+        const card = document.createElement('div');
+        card.className = 'sentence-card';
+        const en = document.createElement('p');
+        en.className = 's-en';
+        en.textContent = `${i + 1}. ${s.en}`;
+        const cn = document.createElement('p');
+        cn.className = 's-cn';
+        cn.textContent = `译：${s.cn}`;
+        const note = document.createElement('p');
+        note.className = 's-note';
+        note.textContent = `解析：${s.note}`;
+        card.append(en, cn, note);
+        sentenceEl.appendChild(card);
       });
 
       audioErr.classList.add('hidden');

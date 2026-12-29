@@ -6,6 +6,28 @@
     "topic": "建筑与环境心理学",
     "en": "Over the past three decades, environmental psychologists have demonstrated that the physical design of buildings profoundly influences how people think, feel, and interact. Spaces flooded with natural daylight, for instance, tend to elevate mood and enhance concentration, whereas windowless rooms often induce fatigue and stress. Ceiling height also plays a subtle yet measurable role: higher ceilings encourage abstract, creative thinking, while lower ceilings promote focused, detail-oriented tasks. Consequently, modern hospitals, schools, and offices are increasingly adopting evidence-based design principles to support both well-being and productivity.",
     "cn": "过去三十年来，环境心理学家已经证明，建筑的物理设计深刻地影响着人们的思考、感受与互动方式。例如，充满自然采光的空间往往能提升情绪并增强专注力，而无窗房间则常常引发疲劳与压力。层高同样发挥着微妙却可测量的作用：较高的天花板鼓励抽象和创造性思维，而较低的天花板则有助于专注、注重细节的任务。因此，现代医院、学校和办公室正越来越多地采用循证设计原则，以兼顾身心健康与工作效率。",
+    "sentences": [
+      {
+        "en": "Over the past three decades, environmental psychologists have demonstrated that the physical design of buildings profoundly influences how people think, feel, and interact.",
+        "cn": "过去三十年来，环境心理学家已经证明，建筑的物理设计深刻地影响着人们的思考、感受与互动方式。",
+        "note": "结构：over the past + 时间段 → 现在完成时 have demonstrated；that 引导宾语从句，how 引导宾语从句。"
+      },
+      {
+        "en": "Spaces flooded with natural daylight, for instance, tend to elevate mood and enhance concentration, whereas windowless rooms often induce fatigue and stress.",
+        "cn": "例如，充满自然采光的空间往往能提升情绪并增强专注力，而无窗房间则常常引发疲劳与压力。",
+        "note": "对比词：whereas（而，表对比）；分词后置定语 flooded with... 修饰 Spaces。"
+      },
+      {
+        "en": "Ceiling height also plays a subtle yet measurable role: higher ceilings encourage abstract, creative thinking, while lower ceilings promote focused, detail-oriented tasks.",
+        "cn": "层高同样发挥着微妙却可测量的作用：较高的天花板鼓励抽象和创造性思维，而较低的天花板则有助于专注、注重细节的任务。",
+        "note": "考点：冒号后解释说明；while 在此表对比“而”。"
+      },
+      {
+        "en": "Consequently, modern hospitals, schools, and offices are increasingly adopting evidence-based design principles to support both well-being and productivity.",
+        "cn": "因此，现代医院、学校和办公室正越来越多地采用循证设计原则，以兼顾身心健康与工作效率。",
+        "note": "衔接词：Consequently（因此，表结果）；高频搭配 both...and...（兼顾……和……）。"
+      }
+    ],
     "vocab": [
       "profoundly (adv.) 深刻地",
       "induce (v.) 引发，导致",
@@ -21,6 +43,28 @@
     "topic": "艺术设计与文化",
     "en": "Despite the ubiquity of screens and automated manufacturing, handmade objects are experiencing a notable resurgence among younger consumers. Psychologists attribute this trend to 'digital fatigue', a growing desire to reconnect with tangible materials and slower rhythms of creation. Unlike mass-produced goods, ceramic vessels, hand-bound notebooks, and woven textiles carry minor imperfections that signify human presence and authenticity. For many designers, blending traditional craftsmanship with computational tools now offers a compelling pathway toward sustainable, emotionally resonant innovation.",
     "cn": "尽管屏幕和自动化制造无处不在，手工制品却在年轻消费者中迎来了显著的复兴。心理学家将这一趋势归因于“数字疲劳”——即人们越来越渴望重新与可触碰的材料和较慢的创作节奏建立联系。与大规模生产的商品不同，陶瓷器皿、手工装订笔记本和编织品带着细微的瑕疵，这些瑕疵恰恰象征着人的存在与真实感。对许多设计师而言，将传统工艺与计算工具相结合，正为可持续且能引发情感共鸣的创新提供了一条极具吸引力的路径。",
+    "sentences": [
+      {
+        "en": "Despite the ubiquity of screens and automated manufacturing, handmade objects are experiencing a notable resurgence among younger consumers.",
+        "cn": "尽管屏幕和自动化制造无处不在，手工制品却在年轻消费者中迎来了显著的复兴。",
+        "note": "让步：Despite + 名词短语（不能直接接句子）；resurgence = revival 同义替换。"
+      },
+      {
+        "en": "Psychologists attribute this trend to 'digital fatigue', a growing desire to reconnect with tangible materials and slower rhythms of creation.",
+        "cn": "心理学家将这一趋势归因于“数字疲劳”——即人们越来越渴望重新与可触碰的材料和较慢的创作节奏建立联系。",
+        "note": "搭配：attribute A to B（把 A 归因于 B）；逗号后为 digital fatigue 的同位语解释。"
+      },
+      {
+        "en": "Unlike mass-produced goods, ceramic vessels, hand-bound notebooks, and woven textiles carry minor imperfections that signify human presence and authenticity.",
+        "cn": "与大规模生产的商品不同，陶瓷器皿、手工装订笔记本和编织品带着细微的瑕疵，这些瑕疵恰恰象征着人的存在与真实感。",
+        "note": "对比：Unlike...（与……不同）；that 引导定语从句修饰 minor imperfections。"
+      },
+      {
+        "en": "For many designers, blending traditional craftsmanship with computational tools now offers a compelling pathway toward sustainable, emotionally resonant innovation.",
+        "cn": "对许多设计师而言，将传统工艺与计算工具相结合，正为可持续且能引发情感共鸣的创新提供了一条极具吸引力的路径。",
+        "note": "主语：动名词短语 blending...tools 作主语，谓语用单数 offers。"
+      }
+    ],
     "vocab": [
       "ubiquity (n.) 无处不在",
       "resurgence (n.) 复兴，回潮",
@@ -36,6 +80,28 @@
     "topic": "城市规划与健康",
     "en": "As global urbanization accelerates, city planners face mounting pressure to balance dense infrastructure with ecological vitality. Research conducted across several metropolitan areas suggests that residents living within a ten-minute walk of parks exhibit significantly lower levels of chronic anxiety than those in concrete-dominated neighbourhoods. Even brief exposure to greenery can lower cortisol levels and restore depleted attention spans. As a result, contemporary urban design increasingly treats pocket parks, rooftop gardens, and tree-lined corridors not as decorative luxuries, but as essential public health infrastructure.",
     "cn": "随着全球城市化进程加快，城市规划者在平衡高密度基础设施与生态活力方面面临越来越大的压力。在多个大都市地区开展的研究表明，居住在距离公园步行十分钟范围内的居民，其慢性焦虑水平显著低于居住在混凝土主导社区的居民。哪怕只是短暂接触绿色植被，也能降低皮质醇水平并恢复耗竭的注意力。因此，当代城市设计越来越多地将口袋公园、屋顶花园和林荫走廊视为不可或缺的公共卫生基础设施，而非装饰性的奢侈品。",
+    "sentences": [
+      {
+        "en": "As global urbanization accelerates, city planners face mounting pressure to balance dense infrastructure with ecological vitality.",
+        "cn": "随着全球城市化进程加快，城市规划者在平衡高密度基础设施与生态活力方面面临越来越大的压力。",
+        "note": "状语从句：As 引导“随着……”；搭配 balance A with B（平衡 A 与 B）。"
+      },
+      {
+        "en": "Research conducted across several metropolitan areas suggests that residents living within a ten-minute walk of parks exhibit significantly lower levels of chronic anxiety than those in concrete-dominated neighbourhoods.",
+        "cn": "在多个大都市地区开展的研究表明，居住在距离公园步行十分钟范围内的居民，其慢性焦虑水平显著低于居住在混凝土主导社区的居民。",
+        "note": "长难句拆解：主干 Research suggests that...；conducted... 修饰 Research；living... 修饰 residents；those 指代 residents。"
+      },
+      {
+        "en": "Even brief exposure to greenery can lower cortisol levels and restore depleted attention spans.",
+        "cn": "哪怕只是短暂接触绿色植被，也能降低皮质醇水平并恢复耗竭的注意力。",
+        "note": "搭配：exposure to...（接触……）；并列谓语 lower... and restore...。"
+      },
+      {
+        "en": "As a result, contemporary urban design increasingly treats pocket parks, rooftop gardens, and tree-lined corridors not as decorative luxuries, but as essential public health infrastructure.",
+        "cn": "因此，当代城市设计越来越多地将口袋公园、屋顶花园和林荫走廊视为不可或缺的公共卫生基础设施，而非装饰性的奢侈品。",
+        "note": "高频句型：treat... not as A, but as B（不把……视为 A，而视为 B）。"
+      }
+    ],
     "vocab": [
       "mounting (adj.) 日益增长的",
       "chronic (adj.) 慢性的，长期的",
@@ -51,6 +117,28 @@
     "topic": "数字媒体与社会",
     "en": "Recommendation algorithms now mediate much of our daily encounter with music, cinema, and visual art. While these systems dramatically reduce the effort required to discover relevant content, critics argue that they inadvertently narrow cultural horizons. By prioritizing familiarity and engagement metrics, platforms frequently steer users toward predictable styles, reinforcing existing preferences rather than sparking serendipitous discovery. Designing interfaces that preserve human curiosity while maintaining convenience remains one of the central challenges for contemporary media theorists.",
     "cn": "如今，推荐算法中介了我们日常接触音乐、电影和视觉艺术的大部分体验。尽管这些系统极大降低了发现相关内容的成本，但批评者认为，它们在无意中收窄了人们的文化视野。通过优先考虑熟悉度和互动指标，平台常常将用户引导向可预测的风格，从而强化既有偏好，而非激发意外的发现。如何在保持便利性的同时保留人类的好奇心，仍是当代媒体理论家面临的核心挑战之一。",
+    "sentences": [
+      {
+        "en": "Recommendation algorithms now mediate much of our daily encounter with music, cinema, and visual art.",
+        "cn": "如今，推荐算法中介了我们日常接触音乐、电影和视觉艺术的大部分体验。",
+        "note": "搭配：encounter with...（与……的接触）；mediate 作动词表“充当媒介”。"
+      },
+      {
+        "en": "While these systems dramatically reduce the effort required to discover relevant content, critics argue that they inadvertently narrow cultural horizons.",
+        "cn": "尽管这些系统极大降低了发现相关内容的成本，但批评者认为，它们在无意中收窄了人们的文化视野。",
+        "note": "让步：While 句首常译“尽管”；required to... 过去分词修饰 effort。"
+      },
+      {
+        "en": "By prioritizing familiarity and engagement metrics, platforms frequently steer users toward predictable styles, reinforcing existing preferences rather than sparking serendipitous discovery.",
+        "cn": "通过优先考虑熟悉度和互动指标，平台常常将用户引导向可预测的风格，从而强化既有偏好，而非激发意外的发现。",
+        "note": "结构：By doing（通过……）；reinforcing... 现在分词表结果；rather than（而非）。"
+      },
+      {
+        "en": "Designing interfaces that preserve human curiosity while maintaining convenience remains one of the central challenges for contemporary media theorists.",
+        "cn": "如何在保持便利性的同时保留人类的好奇心，仍是当代媒体理论家面临的核心挑战之一。",
+        "note": "主语：Designing interfaces that... 整个动名词短语作主语，谓语用单数 remains。"
+      }
+    ],
     "vocab": [
       "mediate (v.) 调解，充当媒介",
       "inadvertently (adv.) 无意中，不经意地",
@@ -66,6 +154,28 @@
     "topic": "科技与可持续发展",
     "en": "Biomimicry involves imitating biological structures and processes to solve complex human engineering problems. Rather than attempting to dominate nature through brute force and energy-intensive materials, innovators study organisms that have evolved remarkably efficient solutions over millions of years. The aerodynamic nose of Japan's bullet train, modelled on the kingfisher's beak, significantly reduced noise and power consumption. Similarly, self-cleaning architectural coatings inspired by lotus leaves demonstrate how observing microscopic natural patterns can yield durable, low-waste technologies.",
     "cn": "仿生学涉及模仿生物结构与过程，以解决复杂的人类工程问题。创新者不再试图通过强力和高耗能材料征服自然，而是研究那些在数百万年中演化出极高效率方案的生物体。借鉴翠鸟喙部设计的日本新干线空气动力学车头，显著降低了噪音与能耗。同样，受荷叶启发的自清洁建筑涂层也表明，观察微观自然模式能够孕育出耐用且低浪费的技术。",
+    "sentences": [
+      {
+        "en": "Biomimicry involves imitating biological structures and processes to solve complex human engineering problems.",
+        "cn": "仿生学涉及模仿生物结构与过程，以解决复杂的人类工程问题。",
+        "note": "定义句：A involves doing B（A 涉及做 B），雅思阅读首句常见出题点。"
+      },
+      {
+        "en": "Rather than attempting to dominate nature through brute force and energy-intensive materials, innovators study organisms that have evolved remarkably efficient solutions over millions of years.",
+        "cn": "创新者不再试图通过强力和高耗能材料征服自然，而是研究那些在数百万年中演化出极高效率方案的生物体。",
+        "note": "对比：Rather than...（而不是……）；that 定语从句修饰 organisms。"
+      },
+      {
+        "en": "The aerodynamic nose of Japan's bullet train, modelled on the kingfisher's beak, significantly reduced noise and power consumption.",
+        "cn": "借鉴翠鸟喙部设计的日本新干线空气动力学车头，显著降低了噪音与能耗。",
+        "note": "插入语：modelled on...（以……为原型）作定语，跳过插入语先读主干更清晰。"
+      },
+      {
+        "en": "Similarly, self-cleaning architectural coatings inspired by lotus leaves demonstrate how observing microscopic natural patterns can yield durable, low-waste technologies.",
+        "cn": "同样，受荷叶启发的自清洁建筑涂层也表明，观察微观自然模式能够孕育出耐用且低浪费的技术。",
+        "note": "并列例子：Similarly（同样地）；yield = produce（产生，孕育）。"
+      }
+    ],
     "vocab": [
       "imitate (v.) 模仿",
       "energy-intensive (adj.) 高耗能的",
@@ -81,6 +191,28 @@
     "topic": "交互设计与认知科学",
     "en": "Conventional wisdom holds that offering users more options inevitably leads to greater satisfaction. However, cognitive research repeatedly exposes a paradox: when confronted with an excessive number of choices, individuals experience decision paralysis and heightened regret. In digital product design, cluttered menus and endless configuration toggles often overwhelm working memory. Effective designers therefore practise progressive disclosure, presenting only essential controls upfront while tucking advanced features into secondary layers until genuinely needed.",
     "cn": "传统观念认为，为用户提供更多选项必然会带来更高的满意度。然而，认知研究一再揭示出一个悖论：当面对过多选择时，个体会出现决策瘫痪并产生更强烈的后悔感。在数字产品设计中，杂乱的菜单和无穷无尽的设置开关往往会让工作记忆不堪重负。因此，优秀的设计师会采用“渐进式披露”策略——在首屏仅呈现核心控件，将高级功能收进次级层级，待真正需要时再展开。",
+    "sentences": [
+      {
+        "en": "Conventional wisdom holds that offering users more options inevitably leads to greater satisfaction.",
+        "cn": "传统观念认为，为用户提供更多选项必然会带来更高的满意度。",
+        "note": "套路：Conventional wisdom holds that...（传统观念认为）后常接转折 However。"
+      },
+      {
+        "en": "However, cognitive research repeatedly exposes a paradox: when confronted with an excessive number of choices, individuals experience decision paralysis and heightened regret.",
+        "cn": "然而，认知研究一再揭示出一个悖论：当面对过多选择时，个体会出现决策瘫痪并产生更强烈的后悔感。",
+        "note": "转折词：However；搭配 be confronted with（面对……）。"
+      },
+      {
+        "en": "In digital product design, cluttered menus and endless configuration toggles often overwhelm working memory.",
+        "cn": "在数字产品设计中，杂乱的菜单和无穷无尽的设置开关往往会让工作记忆不堪重负。",
+        "note": "词汇：overwhelm（使不堪重负，压垮），雅思阅读高频动词。"
+      },
+      {
+        "en": "Effective designers therefore practise progressive disclosure, presenting only essential controls upfront while tucking advanced features into secondary layers until genuinely needed.",
+        "cn": "因此，优秀的设计师会采用“渐进式披露”策略——在首屏仅呈现核心控件，将高级功能收进次级层级，待真正需要时再展开。",
+        "note": "结构：presenting... while tucking... 现在分词短语解释什么是 progressive disclosure。"
+      }
+    ],
     "vocab": [
       "inevitably (adv.) 必然地",
       "paralysis (n.) 瘫痪，停滞",
@@ -96,6 +228,23 @@
     "topic": "文化遗产与数字技术",
     "en": "Traditional dances, oral storytelling, and regional crafts represent fragile forms of intangible heritage that cannot be preserved in glass display cases. To safeguard these practices from disappearing alongside ageing practitioners, cultural institutions are turning to motion capture, photogrammetry, and interactive archives. Although digital documentation cannot fully replace living mentorship within a community, it creates accessible records that enable future generations to study techniques, reinterpret motifs, and sustain cultural continuity in evolving contexts.",
     "cn": "传统舞蹈、口述故事和地方手工艺代表了脆弱的非物质文化遗产，它们无法被保存在玻璃展柜里。为了防止这些技艺随年迈传承人的离去而消失，文化机构正求助于动作捕捉、摄影测量和交互式档案。尽管数字记录无法完全取代社区中的活态师徒传承，但它创建了易于获取的档案，使后代能够在不断演变的语境中研究技艺、重新诠释纹样，并延续文化脉络。",
+    "sentences": [
+      {
+        "en": "Traditional dances, oral storytelling, and regional crafts represent fragile forms of intangible heritage that cannot be preserved in glass display cases.",
+        "cn": "传统舞蹈、口述故事和地方手工艺代表了脆弱的非物质文化遗产，它们无法被保存在玻璃展柜里。",
+        "note": "定语从句：that cannot be preserved... 修饰 intangible heritage（非物质遗产）。"
+      },
+      {
+        "en": "To safeguard these practices from disappearing alongside ageing practitioners, cultural institutions are turning to motion capture, photogrammetry, and interactive archives.",
+        "cn": "为了防止这些技艺随年迈传承人的离去而消失，文化机构正求助于动作捕捉、摄影测量和交互式档案。",
+        "note": "搭配：safeguard A from doing B（保护 A 免于……）；turn to（求助于，转向）。"
+      },
+      {
+        "en": "Although digital documentation cannot fully replace living mentorship within a community, it creates accessible records that enable future generations to study techniques, reinterpret motifs, and sustain cultural continuity in evolving contexts.",
+        "cn": "尽管数字记录无法完全取代社区中的活态师徒传承，但它创建了易于获取的档案，使后代能够在不断演变的语境中研究技艺、重新诠释纹样，并延续文化脉络。",
+        "note": "长难句：Although 让步；enable sb. to do A, B, and C（使某人能够……三个并列动作）。"
+      }
+    ],
     "vocab": [
       "fragile (adj.) 脆弱的",
       "safeguard (v.) 保护，捍卫",
@@ -111,6 +260,28 @@
     "topic": "心理学与创新",
     "en": "Play is frequently dismissed as a frivolous pastime reserved for childhood, yet empirical studies indicate that playful exploration remains vital throughout adulthood. When individuals approach an unfamiliar problem in a low-stakes, experimental mindset, they are far more willing to take intellectual risks and combine seemingly unrelated concepts. This psychological safety lowers the fear of making mistakes, which otherwise stifles originality. Leading research labs and design studios intentionally schedule time for open-ended prototyping precisely to cultivate such breakthroughs.",
     "cn": "玩耍常被轻视为儿童专属的无聊消遣，但实证研究表明，带有玩心的探索在整个成年期都至关重要。当人们以低风险、实验性的心态面对陌生问题时，他们更愿意承担智力上的冒险，并将看似无关的概念结合起来。这种心理安全感降低了对犯错的恐惧——否则这种恐惧会扼杀原创性。顶尖研究实验室和设计工作室之所以刻意安排开放式原型制作的时间，正是为了孕育此类突破。",
+    "sentences": [
+      {
+        "en": "Play is frequently dismissed as a frivolous pastime reserved for childhood, yet empirical studies indicate that playful exploration remains vital throughout adulthood.",
+        "cn": "玩耍常被轻视为儿童专属的无聊消遣，但实证研究表明，带有玩心的探索在整个成年期都至关重要。",
+        "note": "转折：yet（然而）；搭配 be dismissed as（被轻视为……）；vital = essential。"
+      },
+      {
+        "en": "When individuals approach an unfamiliar problem in a low-stakes, experimental mindset, they are far more willing to take intellectual risks and combine seemingly unrelated concepts.",
+        "cn": "当人们以低风险、实验性的心态面对陌生问题时，他们更愿意承担智力上的冒险，并将看似无关的概念结合起来。",
+        "note": "程度加强：far more willing to...（更愿意得多）；take risks（承担风险）。"
+      },
+      {
+        "en": "This psychological safety lowers the fear of making mistakes, which otherwise stifles originality.",
+        "cn": "这种心理安全感降低了对犯错的恐惧——否则这种恐惧会扼杀原创性。",
+        "note": "非限制性定语从句：which 指代 the fear of making mistakes；otherwise（否则）。"
+      },
+      {
+        "en": "Leading research labs and design studios intentionally schedule time for open-ended prototyping precisely to cultivate such breakthroughs.",
+        "cn": "顶尖研究实验室和设计工作室之所以刻意安排开放式原型制作的时间，正是为了孕育此类突破。",
+        "note": "强调目的：precisely to do...（正是为了……）。"
+      }
+    ],
     "vocab": [
       "frivolous (adj.) 无聊的，轻浮的",
       "empirical (adj.) 实证的",
@@ -126,6 +297,28 @@
     "topic": "可持续设计与经济",
     "en": "For much of the twentieth century, industrial manufacturing followed a linear model of 'take, make, dispose', often reinforced by planned obsolescence that encouraged frequent replacement. Facing escalating resource scarcity and electronic waste, designers are now championing circular design principles. Products are engineered for easy disassembly, repair, and component reuse from the very outset. This paradigm shift requires not only material innovation, but also new business models in which companies profit from longevity and maintenance rather than disposable volume.",
     "cn": "在二十世纪的大部分时间里，工业制造遵循“获取—制造—丢弃”的线性模式，并常常受到鼓励频繁换新的“计划性报废”强化。面对日益加剧的资源短缺和电子垃圾问题，设计师们如今正倡导循环设计原则：产品从一开始就为易于拆解、维修和零部件复用而设计。这一范式转变不仅需要材料创新，也需要新的商业模式——让企业通过耐用性与维护服务盈利，而非依赖一次性销量。",
+    "sentences": [
+      {
+        "en": "For much of the twentieth century, industrial manufacturing followed a linear model of 'take, make, dispose', often reinforced by planned obsolescence that encouraged frequent replacement.",
+        "cn": "在二十世纪的大部分时间里，工业制造遵循“获取—制造—丢弃”的线性模式，并常常受到鼓励频繁换新的“计划性报废”强化。",
+        "note": "分词修饰：reinforced by... 修饰 linear model；that 引导定语从句修饰 planned obsolescence。"
+      },
+      {
+        "en": "Facing escalating resource scarcity and electronic waste, designers are now championing circular design principles.",
+        "cn": "面对日益加剧的资源短缺和电子垃圾问题，设计师们如今正倡导循环设计原则。",
+        "note": "词汇：champion 作动词表“倡导，支持”（雅思阅读熟词僻义高频！）。"
+      },
+      {
+        "en": "Products are engineered for easy disassembly, repair, and component reuse from the very outset.",
+        "cn": "产品从一开始就为易于拆解、维修和零部件复用而设计。",
+        "note": "短语：from the very outset（从最开始就）。"
+      },
+      {
+        "en": "This paradigm shift requires not only material innovation, but also new business models in which companies profit from longevity and maintenance rather than disposable volume.",
+        "cn": "这一范式转变不仅需要材料创新，也需要新的商业模式——让企业通过耐用性与维护服务盈利，而非依赖一次性销量。",
+        "note": "结构：not only A, but also B；in which 引导定语从句修饰 business models。"
+      }
+    ],
     "vocab": [
       "escalating (adj.) 不断加剧的",
       "disassembly (n.) 拆解",
@@ -141,6 +334,28 @@
     "topic": "视觉传达与教育",
     "en": "Typography is far more than an aesthetic wrapper for written language; it directly affects cognitive fluency and reading comprehension. Subtle adjustments to line spacing, letter proportions, and column width can measurably alter reading speed and eye fatigue, particularly on backlit digital displays. Research involving university students shows that clear visual hierarchy helps readers locate key arguments rapidly and retain complex information more accurately. Good typography therefore operates invisibly, guiding attention effortlessly without drawing unnecessary focus to itself.",
     "cn": "字体排版绝不仅仅是书面语言的美学外衣；它直接影响认知流畅度与阅读理解能力。对行距、字形比例和栏宽的细微调整，能够显著改变阅读速度和眼部疲劳程度，在背光数字屏幕上尤为明显。针对大学生的研究表明，清晰的视觉层级有助于读者迅速定位核心论点，并更准确地记住复杂信息。因此，优秀的排版总是隐于无形——它毫不费力地引导注意力，而不会过度抢占读者视线。",
+    "sentences": [
+      {
+        "en": "Typography is far more than an aesthetic wrapper for written language; it directly affects cognitive fluency and reading comprehension.",
+        "cn": "字体排版绝不仅仅是书面语言的美学外衣；它直接影响认知流畅度与阅读理解能力。",
+        "note": "高频表达：far more than...（远不止……）；分号连接两句紧密相关的观点。"
+      },
+      {
+        "en": "Subtle adjustments to line spacing, letter proportions, and column width can measurably alter reading speed and eye fatigue, particularly on backlit digital displays.",
+        "cn": "对行距、字形比例和栏宽的细微调整，能够显著改变阅读速度和眼部疲劳程度，在背光数字屏幕上尤为明显。",
+        "note": "搭配：adjustments to...（对……的调整）；alter = change（改变）。"
+      },
+      {
+        "en": "Research involving university students shows that clear visual hierarchy helps readers locate key arguments rapidly and retain complex information more accurately.",
+        "cn": "针对大学生的研究表明，清晰的视觉层级有助于读者迅速定位核心论点，并更准确地记住复杂信息。",
+        "note": "词汇：retain（记住，保留）；locate（定位），阅读定位题高频词。"
+      },
+      {
+        "en": "Good typography therefore operates invisibly, guiding attention effortlessly without drawing unnecessary focus to itself.",
+        "cn": "因此，优秀的排版总是隐于无形——它毫不费力地引导注意力，而不会过度抢占读者视线。",
+        "note": "结构：guiding... 现在分词表伴随；without doing（而不……）。"
+      }
+    ],
     "vocab": [
       "aesthetic (adj.) 美学的，审美的",
       "fluency (n.) 流畅度",
